@@ -111,11 +111,20 @@ real MongoDB database rather than mock data.
 
 ## Screenshots
 
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
+### Create Bug
 ![Create Bug](screenshots/create-bug.png)
 
+### Bug Details
+![Bug Details](screenshots/bug-details.png)
+
+### Automated Test Results
 ![Test Results](screenshots/test-results.png)
+
+### Code0 Development Usage
+![Code0 Usage](screenshots/code0-usage.png)
 
 ## Author
 
